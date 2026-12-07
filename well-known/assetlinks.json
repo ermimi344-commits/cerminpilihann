@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "id.my.cerminpilihan.twa",
+    "sha256_cert_fingerprints": ["FD:85:71:15:EC:56:66:51:F7:FA:4D:C2:A5:A6:F8:65:78:A1:8D:07:2C:52:00:9B:4C:E7:DA:B4:3F:A9:BC:94"]
+  }
+}]
